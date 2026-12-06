@@ -15,7 +15,7 @@
 - **[Quiz Android](https://github.com/yaniil/quiz_androidstudio)** : application de quiz en Kotlin.
 
 #### Outils
-Python · Java · C · Kotlin · SQL (PostgreSQL) · FastAPI · Streamlit · LangGraph · DuckDB · dbt · Airflow · Docker · GitHub Actions
+Python · Java · C · Kotlin · SQL (PostgreSQL) · JavaScript · FastAPI · Streamlit · LangGraph · DuckDB · dbt · Airflow · Docker · GitHub Actions
 
 #### Contact
 zekhnineyani@gmail.com · [LinkedIn](https://www.linkedin.com/in/yani-zekhnine)
