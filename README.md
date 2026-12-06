@@ -1,6 +1,6 @@
 ### Bonjour, je suis Yani Zekhnine
 
-Étudiant en **M2 Informatique (parcours Data)** à l'Université Paris Cité. Je développe des applications et des agents IA (LLM, RAG) qui vérifient leurs réponses.
+Étudiant en **Master 2 Informatique, parcours Données : Algorithmes, Traitement et Analyse** à l'Université Paris Cité. Je développe des applications et des agents IA (LLM, RAG) qui vérifient leurs réponses.
 
 **Je cherche un stage de fin d'études de 4 à 6 mois en développement ou en IA, à partir d'avril 2027, en Île-de-France.**
 
@@ -15,9 +15,9 @@
 - **[Quiz Android](https://github.com/yaniil/quiz_androidstudio)** : application de quiz en Kotlin.
 
 #### Outils
-Python · Java · C · Kotlin · OCaml · SQL (PostgreSQL) · JavaScript (Node.js) · FastAPI · Streamlit · LangGraph · DuckDB · dbt · Airflow · Docker · GitHub Actions
+Python · Java · C · Kotlin · SQL (PostgreSQL) · FastAPI · Streamlit · LangGraph · DuckDB · dbt · Airflow · Docker · GitHub Actions
 
 #### Contact
 zekhnineyani@gmail.com · [LinkedIn](https://www.linkedin.com/in/yani-zekhnine)
 
-*M2 student (Computer Science, Data) — looking for a 6-month software or AI internship from April 2027 (Paris area).*
+*M2 student (Computer Science, Data: Algorithms, Processing and Analysis) — looking for a 6-month software or AI internship from April 2027 (Paris area).*
