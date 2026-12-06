@@ -2,7 +2,7 @@
 
 Étudiant en **M2 Informatique (parcours Data)** à l'Université Paris Cité. Je développe des applications et des agents IA (LLM, RAG) qui vérifient leurs réponses.
 
-🔎 **Je cherche un stage de fin d'études de 4 à 6 mois en développement ou en IA, à partir d'avril 2027, en Île-de-France.**
+**Je cherche un stage de fin d'études de 4 à 6 mois en développement ou en IA, à partir d'avril 2027, en Île-de-France.**
 
 #### Projets IA
 - **[Immo AI Platform](https://github.com/yaniil/immo-ai-platform)** : un assistant qui répond aux questions sur les prix de l'immobilier en Île-de-France à partir des ventes réelles publiées par l'État, estime le prix d'un bien et vérifie chaque chiffre qu'il donne.
